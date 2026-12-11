@@ -1,0 +1,27 @@
+{
+  "current_stage": "01_research",
+  "topic": null,
+  "selected_hook": null,
+  "script": {
+    "fact_check_status": "pending",
+    "rewrite_count": 0,
+    "max_rewrites": 3,
+    "flagged_claims": []
+  },
+  "visual_style": null,
+  "media": {
+    "broken_frames": [],
+    "clean_video_path": "",
+    "max_redraws_per_frame": 3
+  },
+  "daemon": {
+    "publish_time_24h": "10:00"
+  },
+  "packaging": {
+    "approval_status": "pending"
+  },
+  "timestamps": {
+    "published_at": null,
+    "analytics_due_at": null
+  }
+}

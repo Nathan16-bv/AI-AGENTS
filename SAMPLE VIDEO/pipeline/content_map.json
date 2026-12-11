@@ -1,0 +1,95 @@
+{
+  "thresholds": {
+    "outlier_multiplier": 10,
+    "hit_engagement_min": 0.08,
+    "flop_engagement_max": 0.04
+  },
+  "target_accounts": [
+    "account1",
+    "account2",
+    "account3"
+  ],
+  "pillars": [
+    "Pillar 1",
+    "Pillar 2",
+    "Pillar 3"
+  ],
+  "styles": [
+    "Cats",
+    "Minimal",
+    "Cinematic",
+    "Animated"
+  ],
+  "style_stats": {
+    "Cats": {
+      "runs": 1,
+      "avg_score": 0.0667,
+      "best_hook_type": null
+    },
+    "Minimal": {
+      "runs": 0,
+      "avg_score": 0,
+      "best_hook_type": null
+    },
+    "Cinematic": {
+      "runs": 0,
+      "avg_score": 0,
+      "best_hook_type": null
+    },
+    "Animated": {
+      "runs": 0,
+      "avg_score": 0,
+      "best_hook_type": null
+    }
+  },
+  "made_topics": [
+    "goal-setting-alternative"
+  ],
+  "remake_queue": [
+    {
+      "topic_slug": "goal-setting-alternative",
+      "original_hook_type": "question",
+      "test_hooks": [
+        "mistake",
+        "contrarian",
+        "story"
+      ],
+      "status": "pending",
+      "created_at": "2026-12-11T10:00:00Z"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-001",
+      "type": "avoidance",
+      "pattern": "Question hooks underperform for Pillar 2 topics",
+      "confidence": "high",
+      "supporting_cycles": 2,
+      "created_at": "2026-12-04T10:00:00Z"
+    },
+    {
+      "id": "lesson-002",
+      "type": "positive",
+      "pattern": "Contrarian hooks + Cinematic style perform well for Pillar 1",
+      "confidence": "high",
+      "supporting_cycles": 3,
+      "created_at": "2026-11-28T10:00:00Z"
+    },
+    {
+      "id": "lesson-003",
+      "type": "avoidance",
+      "pattern": "Cats visual style with question hook for Pillar 2 yields Flop (engagement ~0.067)",
+      "confidence": "medium",
+      "supporting_cycles": 1,
+      "created_at": "2026-12-11T10:00:00Z"
+    },
+    {
+      "id": "lesson-004",
+      "type": "positive",
+      "pattern": "For Pillar 2 remakes: test mistake, contrarian, or story hooks instead of question",
+      "confidence": "medium",
+      "supporting_cycles": 1,
+      "created_at": "2026-12-11T10:00:00Z"
+    }
+  ]
+}
