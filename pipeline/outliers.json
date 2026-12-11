@@ -1,0 +1,73 @@
+{
+  "accounts": [
+    {
+      "handle": "garyvee",
+      "last_scanned": "2026-12-11T02:21:19.435308Z",
+      "baseline_median": 500000
+    },
+    {
+      "handle": "alexhormozi",
+      "last_scanned": "2026-12-11T02:21:19.435338Z",
+      "baseline_median": 800000
+    },
+    {
+      "handle": "grantcardone",
+      "last_scanned": "2026-12-11T02:21:19.435344Z",
+      "baseline_median": 300000
+    },
+    {
+      "handle": "simonsinek",
+      "last_scanned": "2026-12-11T02:21:19.435347Z",
+      "baseline_median": 400000
+    },
+    {
+      "handle": "melrobbins",
+      "last_scanned": "2026-12-11T02:21:19.435351Z",
+      "baseline_median": 600000
+    }
+  ],
+  "outliers": [
+    {
+      "account": "garyvee",
+      "reel_id": "reel_12345",
+      "url": "https://instagram.com/reel/12345",
+      "views": 8500000,
+      "median_at_scan": 500000,
+      "multiplier": 17.0,
+      "hook_type": "question",
+      "hook_text": "What if everything you knew about productivity was wrong?",
+      "topic": "Productivity myths",
+      "pillar": "Pillar 1",
+      "style": "Blocky 3D",
+      "detected_at": "2026-12-11T01:47:05.410494Z"
+    },
+    {
+      "account": "melrobbins",
+      "reel_id": "reel_11111",
+      "url": "https://instagram.com/reel/11111",
+      "views": 9200000,
+      "median_at_scan": 600000,
+      "multiplier": 15.3,
+      "hook_type": "mistake",
+      "hook_text": "The #1 mistake high achievers make every morning",
+      "topic": "Morning routine mistakes",
+      "pillar": "Pillar 3",
+      "style": "Linocuts",
+      "detected_at": "2026-12-11T01:47:05.410594Z"
+    },
+    {
+      "account": "alexhormozi",
+      "reel_id": "reel_67890",
+      "url": "https://instagram.com/reel/67890",
+      "views": 12000000,
+      "median_at_scan": 800000,
+      "multiplier": 15.0,
+      "hook_type": "contrarian",
+      "hook_text": "Stop setting goals. Do this instead.",
+      "topic": "Goal setting alternative",
+      "pillar": "Pillar 2",
+      "style": "Cats",
+      "detected_at": "2026-12-11T01:47:05.410548Z"
+    }
+  ]
+}

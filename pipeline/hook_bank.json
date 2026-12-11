@@ -1,0 +1,84 @@
+{
+  "hooks": [
+    {
+      "pattern_id": "q1",
+      "hook_type": "question",
+      "template": "What if {assumption} was actually {opposite}?",
+      "avg_multiplier": 14.2,
+      "sample_count": 23,
+      "components": ["challenge_assumption", "reveal_opposite"]
+    },
+    {
+      "pattern_id": "q2",
+      "hook_type": "question",
+      "template": "Why do {percentage}% of people fail at {activity}?",
+      "avg_multiplier": 12.8,
+      "sample_count": 18,
+      "components": ["statistic", "pain_point"]
+    },
+    {
+      "pattern_id": "l1",
+      "hook_type": "list",
+      "template": "{number} {things} that {result} — #3 changed everything",
+      "avg_multiplier": 15.5,
+      "sample_count": 31,
+      "components": ["numbered_list", "tease_payoff"]
+    },
+    {
+      "pattern_id": "l2",
+      "hook_type": "list",
+      "template": "Stop doing these {number} things if you want {outcome}",
+      "avg_multiplier": 13.1,
+      "sample_count": 27,
+      "components": ["negative_list", "desired_outcome"]
+    },
+    {
+      "pattern_id": "c1",
+      "hook_type": "contrarian",
+      "template": "Everyone says {common_advice}. Here's why that's wrong.",
+      "avg_multiplier": 16.3,
+      "sample_count": 19,
+      "components": ["contradict_wisdom", "promise_proof"]
+    },
+    {
+      "pattern_id": "c2",
+      "hook_type": "contrarian",
+      "template": "The {popular_method} is a trap. Do {alternative} instead.",
+      "avg_multiplier": 14.9,
+      "sample_count": 22,
+      "components": ["expose_trap", "offer_alternative"]
+    },
+    {
+      "pattern_id": "m1",
+      "hook_type": "mistake",
+      "template": "The #1 mistake {audience} makes with {topic} (and how to fix it)",
+      "avg_multiplier": 17.1,
+      "sample_count": 25,
+      "components": ["identify_mistake", "target_audience", "promise_fix"]
+    },
+    {
+      "pattern_id": "m2",
+      "hook_type": "mistake",
+      "template": "I wasted {time/money} on {wrong_approach}. Don't make my mistake.",
+      "avg_multiplier": 13.7,
+      "sample_count": 16,
+      "components": ["personal_loss", "warning", "authority"]
+    },
+    {
+      "pattern_id": "s1",
+      "hook_type": "story",
+      "template": "How I went from {start_state} to {end_state} in {timeframe}",
+      "avg_multiplier": 11.4,
+      "sample_count": 14,
+      "components": ["transformation", "timeframe", "relatability"]
+    },
+    {
+      "pattern_id": "s2",
+      "hook_type": "story",
+      "template": "{person} told me '{advice}' — it changed my {domain} forever",
+      "avg_multiplier": 10.8,
+      "sample_count": 12,
+      "components": ["authority_figure", "specific_advice", "life_change"]
+    }
+  ]
+}

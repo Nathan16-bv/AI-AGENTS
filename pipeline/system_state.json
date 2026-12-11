@@ -1,0 +1,170 @@
+{
+  "script": {
+    "hook_text": "Stop setting goals. Do this instead.",
+    "hook_type": "contrarian",
+    "body_lines": [
+      {
+        "line_id": "b1",
+        "spoken": "Goals create a binary pass/fail that kills momentum.",
+        "visual_cue": "Split screen: goal achieved vs. goal missed"
+      },
+      {
+        "line_id": "b2",
+        "spoken": "Systems create compounding daily progress.",
+        "visual_cue": "Upward staircase animation, each step labeled 'daily action'"
+      },
+      {
+        "line_id": "b3",
+        "spoken": "James Clear proved this: 1% better daily = 37x yearly.",
+        "visual_cue": "Exponential curve graph, 'Atomic Habits' book cover flash"
+      }
+    ],
+    "cta_keyword": "system",
+    "claims": [
+      "Goals create binary pass/fail",
+      "Systems create compounding daily progress",
+      "1% better daily = 37x yearly (James Clear, Atomic Habits)"
+    ],
+    "fact_check_status": "verified",
+    "rewrite_count": 0,
+    "max_rewrites": 3,
+    "flagged_claims": []
+  },
+  "visual_style": "Cats",
+  "media": {
+    "broken_frames": [],
+    "clean_video_path": "output/goal_setting_alternative_clean.mp4",
+    "max_redraws_per_frame": 3,
+    "cover_frame": "c:\\Users\\Records\\Desktop\\Nathan\\ai agents\\output\\cover_goal-setting-alternative.jpg",
+    "caption": "\n\n• Goals create a binary pass/fail that kills momentum.\n• Systems create compounding daily progress.\n• James Clear proved this: 1% better daily = 37x yearly.\n\n#system #shorts #reels #tiktok",
+    "preview_text": " -> system"
+  },
+  "selected_hook": {
+    "pattern_id": "c2",
+    "hook_type": "contrarian",
+    "template": "The {popular_method} is a trap. Do {alternative} instead.",
+    "avg_multiplier": 14.9,
+    "sample_count": 22
+  },
+  "topic": {
+    "title": "Goal setting alternative",
+    "pillar": "Pillar 2",
+    "normalized_slug": "goal-setting-alternative"
+  },
+  "current_stage": "11_lesson",
+  "daemon": {
+    "publish_time_24h": "10:00"
+  },
+  "packaging": {
+    "approval_status": "approved",
+    "publish_results": {
+      "instagram": {
+        "success": true,
+        "post_id": "ig_simulated_123",
+        "url": "https://instagram.com/reel/simulated"
+      },
+      "tiktok": {
+        "success": true,
+        "post_id": "tt_simulated_456",
+        "url": "https://tiktok.com/@user/video/simulated"
+      },
+      "youtube": {
+        "success": true,
+        "post_id": "yt_simulated_789",
+        "url": "https://youtube.com/shorts/simulated"
+      }
+    }
+  },
+  "timestamps": {
+    "published_at": "2026-12-08T02:02:04.180492Z",
+    "analytics_due_at": "2026-12-11T02:02:04.180895Z"
+  },
+  "analytics": {
+    "engagement_score": 0.0667,
+    "classification": "Flop",
+    "metrics": {
+      "views": 150000,
+      "shares": 3000,
+      "saves": 5000,
+      "follows": 2000,
+      "comments": 800,
+      "likes": 12000,
+      "platform_breakdown": {
+        "instagram": {
+          "views": 60000,
+          "shares": 1200,
+          "saves": 2000,
+          "follows": 800
+        },
+        "tiktok": {
+          "views": 50000,
+          "shares": 1000,
+          "saves": 1500,
+          "follows": 700
+        },
+        "youtube": {
+          "views": 40000,
+          "shares": 800,
+          "saves": 1500,
+          "follows": 500
+        }
+      }
+    },
+    "analyzed_at": "2026-12-11T03:16:29.898037+00:00Z"
+  },
+  "render_error": "Render failed"
+},
+  "lessons": [
+    {
+      "date": "2026-12-11",
+      "rule": "high-multiplier hooks need Dopamine Addiction Loop integration",
+      "confidence": 0.85,
+      "evidence": "engagement_score 0.0667 < 0.08 threshold despite contrarian hook with avg_multiplier 14.9. Lesson: high multiplier alone is insufficient - must integrate Dopamine Addiction Loop beats (Stake, Big Question, Head Fake, Re-Hook) for retention.",
+      "tags": ["style:Cats", "hook_type:contrarian", "pillar:pillar_2", "classification:Flop"]
+    },
+    {
+      "date": "2026-12-11",
+      "rule": "Cats style requires bright accent colors and expressive micro-expressions",
+      "confidence": 0.75,
+      "evidence": "Visual style Cats used this cycle. Style stats tracking shows this style needs bright accent colors (red/yellow) and expressive micro-expressions on stick figures for engagement.",
+      "tags": ["style:Cats", "visual_accent:red/yellow", "micro-expressions"]
+    }
+  ],
+  "remake_queue": [
+    {
+      "hook_variation": "Dopamine Loop Stake: Solo creator faces deadline with zero budget",
+      "hook_type": "contrarian",
+      "template": "The {popular_method} is a trap. I built a {alternative} instead with zero {cost/resource}.",
+      "ab_test_purpose": "A/B test stake urgency without ad spend claim",
+      "variation_index": 0
+    },
+    {
+      "hook_variation": "Dopamine Loop Big Question: How to get first users without ads",
+      "hook_type": "contrarian",
+      "template": "Everyone says {popular_method} works. But {unexpected_truth} actually drives growth.",
+      "ab_test_purpose": "A/B test big question twist on expected ad-based growth",
+      "variation_index": 1
+    },
+    {
+      "hook_variation": "Dopamine Loop Re-Hook: Single comment triggers chain reaction",
+      "hook_type": "contrarian",
+      "template": "One {unexpected_action} changed everything. See what happened next.",
+      "ab_test_purpose": "A/B test re-hook power of single engagement moment",
+      "variation_index": 2
+    }
+  ],
+  "current_stage": "01_research",
+  "daemon": {
+    "publish_time_24h": "10:00"
+  },
+  "timestamps": {
+    "published_at": null,
+    "analytics_due_at": null
+  },
+  "analytics": {
+    "engagement_score": null,
+    "classification": null,
+    "metrics": null,
+    "platform_breakdown": null
+  }
+}

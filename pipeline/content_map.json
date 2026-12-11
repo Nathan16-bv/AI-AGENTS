@@ -1,0 +1,92 @@
+{
+  "min_outlier_multiplier": 10,
+  "min_outlier_views": 10000,
+  "hit_engagement_threshold": 0.08,
+  "target_accounts": [
+    "garyvee",
+    "alexhormozi",
+    "grantcardone",
+    "simonsinek",
+    "melrobbins"
+  ],
+  "pillars": [
+    "Pillar 1",
+    "Pillar 2",
+    "Pillar 3"
+  ],
+  "styles": [
+    "Blocky 3D",
+    "Cats",
+    "Linocuts",
+    "Stick Figures"
+  ],
+  "style_stats": {
+    "Blocky 3D": {
+      "runs": 0,
+      "avg_score": 0.0
+    },
+    "Cats": {
+      "runs": 2,
+      "avg_score": 0.0667
+    },
+    "Linocuts": {
+      "runs": 0,
+      "avg_score": 0.0
+    },
+    "Stick Figures": {
+      "runs": 0,
+      "avg_score": 0.0
+    }
+  },
+  "made_topics": [
+    "goal-setting-alternative"
+  ],
+  "remake_queue": [],
+  "lessons": [
+    {
+      "date": "init",
+      "rule": "Prioritize proven high-multiplier opening hooks from hook_bank.json and match visual style to topic energy.",
+      "confidence": "seed"
+    },
+    {
+      "date": "2026-12-11",
+      "rule": "Flop analysis: style:Cats, hook_type:contrarian, pillar:pillar_2",
+      "confidence": "medium",
+      "evidence": {
+        "video_topic": "Goal setting alternative",
+        "visual_style": "Cats",
+        "hook_type": "contrarian",
+        "engagement_score": 0.0667,
+        "views": 150000,
+        "shares": 3000,
+        "saves": 5000,
+        "follows": 2000
+      },
+      "tags": [
+        "style:Cats",
+        "hook_type:contrarian",
+        "pillar:pillar_2"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "rule": "Flop analysis: style:Cats, hook_type:contrarian, pillar:pillar_2",
+      "confidence": "medium",
+      "evidence": {
+        "video_topic": "Goal setting alternative",
+        "visual_style": "Cats",
+        "hook_type": "contrarian",
+        "engagement_score": 0.0667,
+        "views": 150000,
+        "shares": 3000,
+        "saves": 5000,
+        "follows": 2000
+      },
+      "tags": [
+        "style:Cats",
+        "hook_type:contrarian",
+        "pillar:pillar_2"
+      ]
+    }
+  ]
+}

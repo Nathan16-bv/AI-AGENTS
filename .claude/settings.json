@@ -1,0 +1,45 @@
+{
+  "hooks": {
+    "SubagentStop": [
+      {
+        "matcher": "fact-style-agent",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Read pipeline/system_state.json. If script.fact_check_status is 'flagged' and script.rewrite_count < script.max_rewrites, return {\"ok\": false, \"reason\": \"Fact check flagged claims. Route back to @script-agent to rewrite flagged_claims and increment script.rewrite_count.\"}. If script.fact_check_status is 'verified' and visual_style is in ['Blocky 3D', 'Cats', 'Linocuts', 'Stick Figures'], return {\"ok\": true}. Return {\"ok\": false, \"reason\": \"Verification or visual_style incomplete.\"}."
+          }
+        ]
+      },
+      {
+        "matcher": "frame-check-agent",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Read pipeline/system_state.json. If media.broken_frames is non-empty, return {\"ok\": false, \"reason\": \"Broken frames still listed in media.broken_frames (such as six fingers or artifacts). Redraw each broken frame up to max_redraws_per_frame, clear fixed indices from media.broken_frames, and rebuild media.clean_video_path.\"}. Return {\"ok\": true}."
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import sys, json; cmd=json.load(sys.stdin).get('tool_input',{}).get('command',''); sys.exit(2 if 'publish_system.py' in cmd and '--yes' not in cmd else 0)\""
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Read pipeline/system_state.json and inject current_stage, daemon.publish_time_24h, packaging.approval_status, timestamps.published_at, and timestamps.analytics_due_at into context so the 24/7 loop resumes correctly after any session reset or reboot."
+          }
+        ]
+      }
+    ]
+  }
+}
