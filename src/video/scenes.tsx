@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate } from "@remotion/core";
+import { AbsoluteFill, interpolate } from "remotion";
 
 // Style-specific visual generation would use AI image generation APIs
 // For now, placeholder components that render styled divs

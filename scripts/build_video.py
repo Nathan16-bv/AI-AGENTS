@@ -72,12 +72,12 @@ def generate_remotion_composition(script: Dict, visual_style: str, topic: Dict) 
 
     # Hook scene (0-3s)
     scenes_code.append(f'''
-    // Hook Scene (0-3s)
+    {{/* Hook Scene (0-3s) */}}
     <Sequence from={{0}} durationInFrames={{90}} name="hook">
       <HookScene
         hookText="{hook_text.replace('"', '\\"')}"
         visualStyle="{visual_style}"
-        stylePrompts={json.dumps(style_prompts)}
+        stylePrompts={{{json.dumps(style_prompts)}}}
       />
     </Sequence>''')
 
@@ -88,51 +88,77 @@ def generate_remotion_composition(script: Dict, visual_style: str, topic: Dict) 
         spoken_text = line.get("spoken", "") if isinstance(line, dict) else str(line)
         duration = max(60, len(spoken_text.split()) * 10)  # ~3 words per second at 30fps
         scenes_code.append(f'''
-    // Body Line {i+1}
+    {{/* Body Line {i+1} */}}
     <Sequence from={{{frame}}} durationInFrames={{{duration}}} name="body-{i}">
       <BodyScene
         line="{spoken_text.replace('"', '\\"')}"
         visualStyle="{visual_style}"
-        stylePrompts={json.dumps(style_prompts)}
-        lineIndex={i}
+        stylePrompts={{{json.dumps(style_prompts)}}}
+        lineIndex={{{i}}}
       />
     </Sequence>''')
         frame += duration
 
     # CTA scene
     scenes_code.append(f'''
-    // CTA Scene
+    {{/* CTA Scene */}}
     <Sequence from={{{frame}}} durationInFrames={{90}} name="cta">
       <CTAScene
         ctaKeyword="{cta_keyword}"
         visualStyle="{visual_style}"
-        stylePrompts={json.dumps(style_prompts)}
+        stylePrompts={{{json.dumps(style_prompts)}}}
       />
     </Sequence>''')
 
-    composition = f'''import {{ Composition, Sequence }} from "@remotion/core";
+    composition = f'''import React from "react";
+import {{ AbsoluteFill, Sequence }} from "remotion";
 import {{ HookScene, BodyScene, CTAScene }} from "./scenes";
 
 export const Video: React.FC = () => (
-  <Composition
-    id="video"
-    width={{1080}}
-    height={{1920}}
-    fps={{30}}
-    durationInFrames={{{frame + 90}}}
-    defaultProps={{}}
-  >
+  <AbsoluteFill>
     {''.join(scenes_code)}
-  </Composition>
+  </AbsoluteFill>
 );'''
 
     return composition
 
 
+def generate_root() -> str:
+    """Generate Root.tsx — registers the Video composition (duration set at render time via calculateMetadata is future work; durationInFrames placeholder is overridden by the composition default if metadata hook added)."""
+    return '''import React from "react";
+import { Composition } from "remotion";
+import { Video } from "./Video";
+
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <Composition
+        id="Video"
+        component={Video}
+        durationInFrames={420}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+    </>
+  );
+};
+'''
+
+
+def generate_entrypoint() -> str:
+    """Generate index.tsx — Remotion entry point calling registerRoot."""
+    return '''import { registerRoot } from "remotion";
+import { RemotionRoot } from "./Root";
+
+registerRoot(RemotionRoot);
+'''
+
+
 def generate_scene_components(visual_style: str) -> str:
     """Generate scene components for the visual style"""
     return '''import React from "react";
-import { AbsoluteFill, interpolate } from "@remotion/core";
+import { AbsoluteFill, interpolate } from "remotion";
 
 // Style-specific visual generation would use AI image generation APIs
 // For now, placeholder components that render styled divs
@@ -242,7 +268,7 @@ def render_video(output_path: str) -> bool:
     try:
         cmd = [
             "npx", "remotion", "render",
-            "src/video/Video.tsx", "Video",
+            "src/video/index.tsx", "Video",
             output_path,
             "--codec=h264", "--crf=20"
         ]
@@ -338,6 +364,10 @@ def main():
         f.write(composition)
     with open(SRC_VIDEO_DIR / "scenes.tsx", "w") as f:
         f.write(scenes)
+    with open(SRC_VIDEO_DIR / "Root.tsx", "w") as f:
+        f.write(generate_root())
+    with open(SRC_VIDEO_DIR / "index.tsx", "w") as f:
+        f.write(generate_entrypoint())
 
     # Create package.json if missing
     pkg_json = SRC_VIDEO_DIR.parent.parent / "package.json"
@@ -351,7 +381,7 @@ def main():
             "dependencies": {
                 "react": "^18.2.0",
                 "react-dom": "^18.2.0",
-                "@remotion/core": "^4.0.0",
+                "remotion": "^4.0.0",
                 "@remotion/cli": "^4.0.0"
             }
         }

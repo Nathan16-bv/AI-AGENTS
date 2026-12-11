@@ -2,12 +2,19 @@
   "name": "video-pipeline",
   "private": true,
   "scripts": {
-    "render": "remotion render src/video/Video.tsx Video output/video.mp4"
+    "render": "remotion render src/video/index.tsx Video output/video.mp4"
   },
   "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "@remotion/core": "^4.0.0",
-    "@remotion/cli": "^4.0.0"
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0"
   }
 }
